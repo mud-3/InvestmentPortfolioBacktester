@@ -1,13 +1,11 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.50.0-FF4B4B?logo=streamlit)
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-# Student Portfolio Playground
-
-Welcome to **Student Portfolio Playground**! 🎓💹  
+# Investment Portfolio Backtester & Optimizer
 
 This is a personal side project developed by a university student to experiment with **portfolio building, optimization, and financial data visualization**.  
-It’s designed as a learning playground where you can explore how different portfolio strategies perform — all inside an interactive web app.
+It’s designed as a place where you can explore how different portfolio strategies perform — all inside an interactive web app.
 
 Check it out here 👉 [Student Portfolio Playground](https://codingluisng-investment-portfolio-backtester.streamlit.app)
 
@@ -34,11 +32,11 @@ Check it out here 👉 [Student Portfolio Playground](https://codingluisng-inves
     - Portfolio growth over time
     ![Portfolio Growth](assets/Screenshot_Portfolio_Value.png)
     - Asset allocation pie charts
-    ![Portfolio Growth](assets/Screenshot_Asset_allocation.png)
+    ![Asset Allocation](assets/Screenshot_Asset_allocation.png)
     - Risk vs Return scatter plot
-    ![Portfolio Growth](assets/Screenshot_risk_reward.png)
+    ![Risk and Reward](assets/Screenshot_risk_reward.png)
     - Correlation heatmaps
-    ![Portfolio Growth](assets/Screenshot_correlation.png)
+    ![Correlation Heatmaps](assets/Screenshot_correlation.png)
 
 
 ---
@@ -56,7 +54,7 @@ Choose an objective and let the system search for the best possible combination 
 - **Beta** – target market sensitivity  
 - **Diversification Score** – maximize cross-asset independence  
 
-Each optimization run generates **thousands of random portfolios**, evaluates them, and visualizes the results using interactive **Plotly** scatter charts.
+Each optimization run **Monte Carlo simulation**, evaluates them, and visualizes the results using interactive **Plotly** scatter charts.
 
 ![Optimize Portfolio 1](assets/Screenshot_optimize_portfolio1.png)
 ![Optimize Portfolio 2](assets/Screenshot_optimize_portfolio2.png)
@@ -117,22 +115,5 @@ A friendly educational section that helps users understand key financial metrics
    streamlit run main.py
    ```
 
----
-
-## Notes
-
-- This is a **student project**, built mostly for learning and experimentation.
-- It’s **not financial advice**—just a sandbox to play around with portfolio data.
-- Some features are still in progress:
-  - Time-based strategies
-  - Enhanced portfolio analytics
-  - Better UI tweaks and responsiveness
-
----
-
-Made with ❤️ by Luis Ng, a CS student trying to combine coding and finance into a fun side project.
-
----
-
-## License
-This project is licensed under the [MIT License](LICENSE).
+   ---
+   For analytical and educational purposes only; not financial advice.
