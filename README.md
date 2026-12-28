@@ -106,8 +106,7 @@ A friendly educational section that helps users understand key financial metrics
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/mud-3/InvestmentPortfolioBacktester.git.git
-   cd student-portfolio-playground
+   git clone https://github.com/mud-3/InvestmentPortfolioBacktester.git
    ```
 2. Install dependencies:
    ```bash
