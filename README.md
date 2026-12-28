@@ -7,7 +7,7 @@
 This is a personal side project developed by a university student to experiment with **portfolio building, optimization, and financial data visualization**.  
 It’s designed as a place where you can explore how different portfolio strategies perform — all inside an interactive web app.
 
-Check it out here 👉 [Student Portfolio Playground](https://codingluisng-investment-portfolio-backtester.streamlit.app)
+Check it out here 👉 [Investment Portfolio Backtester](https://codingluisng-investment-portfolio-backtester.streamlit.app)
 
 ---
 
@@ -54,7 +54,7 @@ Choose an objective and let the system search for the best possible combination 
 - **Beta** – target market sensitivity  
 - **Diversification Score** – maximize cross-asset independence  
 
-Each optimization run **Monte Carlo simulation**, evaluates them, and visualizes the results using interactive **Plotly** scatter charts.
+Each optimization runs a **Monte Carlo simulation**, evaluates thousands of portfolios, and visualizes the results using interactive **Plotly** scatter charts.
 
 ![Optimize Portfolio 1](assets/Screenshot_optimize_portfolio1.png)
 ![Optimize Portfolio 2](assets/Screenshot_optimize_portfolio2.png)
@@ -105,6 +105,7 @@ A friendly educational section that helps users understand key financial metrics
 1. Clone the repo:
    ```bash
    git clone https://github.com/mud-3/InvestmentPortfolioBacktester.git
+   cd InvestmentPortfolioBacktester
    ```
 2. Install dependencies:
    ```bash
@@ -115,5 +116,5 @@ A friendly educational section that helps users understand key financial metrics
    streamlit run main.py
    ```
 
-   ---
-   For analytical and educational purposes only; not financial advice.
+---
+For analytical and educational purposes only; not financial advice.
